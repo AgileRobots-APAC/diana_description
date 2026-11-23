@@ -48,10 +48,17 @@ joint5:
     velocity_offset: 0.35
     deceleration_limit: 17.0
 
+# Joint6 limits depend on the robot accessory. If you don't use drag handle 
+# and want to have larger workspace, please use "Without Drag Handle" branch.
 joint6:
   limit:
+    # --------- With Drag Handle ----------
     lower: -1.745329252
     upper:  1.745329252
+    # -------- Without Drag Handle --------
+    # lower: -3.12413936
+    # upper:  3.12413936
+    # -------------------------------------
     velocity: 5.3232542186 
     effort: 24.0
   position_based_velocity_limits:

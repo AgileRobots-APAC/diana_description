@@ -39,11 +39,8 @@
     <link name="${prefix}${name}">
       <visual name="${prefix}${name}_visual">
         <geometry>
-          <mesh filename="package://${description_pkg}/meshes/robots/${robot_type}/visual/${name}.stl" />
+          <mesh filename="package://${description_pkg}/meshes/robots/${robot_type}/visual/${name}.dae" />
         </geometry>
-        <material name="${prefix}${name}_material">
-          <color rgba="0.7 0.7 0.7 1" />
-        </material>
       </visual>
       <collision name="${prefix}${name}_collision">
         <geometry>

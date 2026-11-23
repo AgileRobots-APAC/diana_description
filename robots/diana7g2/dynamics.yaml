@@ -6,7 +6,7 @@ joint1:
     friction: 0.1
     mu_coulomb: 0
     mu_viscous: 16
-    motor_inertia: 0.00004206399  
+    motor_inertia: 0.0
     gear_ratio: 120.0 
 joint2:
   dynamic:
@@ -16,7 +16,7 @@ joint2:
     friction: 0.1
     mu_coulomb: 0
     mu_viscous: 16
-    motor_inertia: 0.00004206399
+    motor_inertia: 0.0
     gear_ratio: 120.0
 joint3:
   dynamic:
@@ -26,7 +26,7 @@ joint3:
     friction: 0.1
     mu_coulomb: 0
     mu_viscous: 16
-    motor_inertia: 0.00003211626
+    motor_inertia: 0.0
     gear_ratio: 120.0
 joint4:
   dynamic:
@@ -36,7 +36,7 @@ joint4:
     friction: 0.1
     mu_coulomb: 0
     mu_viscous: 16
-    motor_inertia: 0.00003211626
+    motor_inertia: 0.0
     gear_ratio: 120.0
 joint5:
   dynamic:
@@ -46,8 +46,8 @@ joint5:
     friction: 0.1
     mu_coulomb: 0
     mu_viscous: 16
-    motor_inertia: 0.00003211626
-    gear_ratio: 80.0
+    motor_inertia: 0.0
+    gear_ratio: 100.0
 joint6:
   dynamic:
     D: 1  
@@ -56,15 +56,15 @@ joint6:
     friction: 0.1
     mu_coulomb: 0
     mu_viscous: 16
-    motor_inertia: 0.00003211626
-    gear_ratio: 80.0
+    motor_inertia: 0.00
+    gear_ratio: 100.0
 joint7:
   dynamic:
     D: 1  
     K: 7000 
-    damping: 0.0
+    damping: 0.003
     friction: 0.1
     mu_coulomb: 0
     mu_viscous: 16
-    motor_inertia: 0.00003211626
-    gear_ratio: 80.0
+    motor_inertia: 0.0
+    gear_ratio: 100.0
