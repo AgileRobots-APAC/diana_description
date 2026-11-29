@@ -86,7 +86,7 @@ if __name__ == '__main__':
     ROBOTS = ['diana3', 'diana7', 'diana7g2']
     ROBOTS_WITHOUT_SRDF = []
 
-    END_EFFECTORS = ['none',]
+    END_EFFECTORS = ['none']
 
     parser = argparse.ArgumentParser(
         description="""

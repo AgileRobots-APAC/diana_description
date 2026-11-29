@@ -34,12 +34,11 @@ def robot_state_publisher_spawner(context: LaunchContext, robot_type):
         robot_type_str + '.urdf.xacro',
     )
 
-   
     robot_description = xacro.process_file(
         diana_xacro_filepath,
         mappings={
-            'hand': 'false',   
-            'ee_id': 'none'  
+            'hand': 'false',
+            'ee_id': 'none'
         },
     ).toprettyxml(indent='  ')
 
@@ -86,7 +85,7 @@ def generate_launch_description():
                 package='joint_state_publisher_gui',
                 executable='joint_state_publisher_gui',
                 name='joint_state_publisher_gui',
-                parameters=[{'source_list':['manual_joint_states']}]
+                parameters=[{'source_list': ['manual_joint_states']}]
             ),
 
             Node(
