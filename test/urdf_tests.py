@@ -35,16 +35,18 @@ def get_diana_urdf_xacro(robot_type: str):
         robot_type+'.urdf.xacro',
     )
 
+
 @pytest.mark.parametrize('robot_type', TEST_PARAMETERS)
 def test_diana_urdf_is_well_formed(robot_type: str):
     urdf = xacro.process_file(
-        get_diana_urdf_xacro(robot_type), 
+        get_diana_urdf_xacro(robot_type),
         mappings={'gazebo': 'false'}
     ).toxml()
     root = ET.fromstring(urdf)
 
     assert root.tag == 'robot', 'urdf must have topmost level robot tag'
     assert len(root) > 0, 'urdf cannot be empty'
+
 
 @pytest.mark.parametrize('robot_type', TEST_PARAMETERS)
 def test_diana_without_ee(robot_type: str):
@@ -57,10 +59,11 @@ def test_diana_without_ee(robot_type: str):
     assert root.find(f".//joint[@name='{robot_type}_finger_joint1']") is None
     assert root.find(f".//joint[@name='{robot_type}_finger_joint2']") is None
 
+
 @pytest.mark.parametrize('robot_type', TEST_PARAMETERS)
 def test_diana_has_main_joints(robot_type: str):
     urdf = xacro.process_file(
-        get_diana_urdf_xacro(robot_type), 
+        get_diana_urdf_xacro(robot_type),
         mappings={'gazebo': 'false'}
     ).toxml()
     root = ET.fromstring(urdf)
