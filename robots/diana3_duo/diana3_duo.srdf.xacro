@@ -68,6 +68,7 @@
   <xacro:loop i="0"/>
 
   <disable_collisions link1="diana_duo_mount_mounting_point" link2="diana_duo_mount_origin" reason="Adjacent"/>
+  <disable_collisions link1="diana_duo_mount_mounting_point" link2="head_link" reason="Adjacent"/>
   <disable_collisions link1="diana_duo_mount_mounting_point" link2="diana_duo_mount_${arm_prefixes_list[0]}" reason="Adjacent"/>
   <disable_collisions link1="diana_duo_mount_mounting_point" link2="diana_duo_mount_${arm_prefixes_list[1]}" reason="Adjacent"/>
   <disable_collisions link1="diana_duo_mount_origin" link2="diana_duo_mount_${arm_prefixes_list[0]}" reason="Adjacent"/>
